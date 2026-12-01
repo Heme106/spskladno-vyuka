@@ -55,5 +55,13 @@ print(f"První znak: {text[0]}")
 print(f"Poslední znak: {text[-1]}")
 print(f"Text pozpátku: {text[::-1]}")
 """
-
-print()
+"""
+seznam = ["Matrix", "Logan"]
+for _ in range(3):
+    film = input("Zadej název filmu: ")
+    seznam.append(film)
+print("Tvoje oblíbené filmy jsou:")
+for film in seznam:
+    print(film)
+print(f"V seznamu je: {len(seznam)} filmů")
+"""
