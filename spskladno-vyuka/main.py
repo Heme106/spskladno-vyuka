@@ -64,6 +64,8 @@ print("Tvoje oblíbené filmy jsou:")
 for film in seznam:
     print(film)
 print(f"V seznamu je: {len(seznam)} filmů")
+
+"""
 """
 for cislo in range(50):
     cislo += 1
@@ -75,3 +77,4 @@ for cislo in range(50):
         break
     else:
         print(cislo)
+"""
