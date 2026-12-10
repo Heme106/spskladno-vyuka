@@ -65,3 +65,13 @@ for film in seznam:
     print(film)
 print(f"V seznamu je: {len(seznam)} filmů")
 """
+for cislo in range(50):
+    cislo += 1
+    if cislo % 3 == 0:
+        print("Fizz")
+        continue
+    elif cislo % 7 == 0:
+        print(f"STOP na čísle {cislo}")
+        break
+    else:
+        print(cislo)
